@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# GHC build artefacts
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+dist/
+dist-newstyle/
+.ghc.environment.*
+
+# Compiled executable
+/proj
+
+# Course statement and lecture material (not published)
+Docs/
+
+# Python cache (test oracle)
+__pycache__/
+*.pyc
