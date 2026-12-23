@@ -14,7 +14,7 @@ dist-newstyle/
 /proj
 
 # Course statement and lecture material (not published)
-Docs/
+*.pdf
 
 # Python cache (test oracle)
 __pycache__/
