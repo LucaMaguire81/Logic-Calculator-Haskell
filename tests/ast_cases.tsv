@@ -1,0 +1,7 @@
+a&b	And (Var 'a') (Var 'b')
+a&b&c	And (And (Var 'a') (Var 'b')) (Var 'c')
+a&b|c	Or (And (Var 'a') (Var 'b')) (Var 'c')
+a&(b|c)	And (Var 'a') (Or (Var 'b') (Var 'c'))
+!a|a	Or (Not (Var 'a')) (Var 'a')
+T&!b	And (Const True) (Not (Var 'b'))
+x|y&z	Or (Var 'x') (And (Var 'y') (Var 'z'))
